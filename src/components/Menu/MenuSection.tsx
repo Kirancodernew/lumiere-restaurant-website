@@ -127,7 +127,6 @@ export const MenuSection: React.FC = () => {
                 key={category.id}
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={() => setSelectedCategory(category.id)}
                 className={`group relative flex items-center space-x-3 px-8 py-4 rounded-2xl font-semibold text-lg transition-all duration-300 overflow-hidden ${
                   selectedCategory === category.id
                     ? 'text-white shadow-2xl transform scale-105'
